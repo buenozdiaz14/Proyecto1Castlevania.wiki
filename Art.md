@@ -1,5 +1,5 @@
  # Mood Analysis
-The concept art for Castlevania (1986) was aiming for a gothic look, taking catholic elements and mixing them with sinister imagery like demons and vampires.
+The game art for Castlevania (1986) was aiming for an edgy gothic look, taking catholic elements and mixing them with sinister imagery like demons and vampires. 
 
 # Concept art
 
