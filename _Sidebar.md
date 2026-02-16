@@ -1,6 +1,6 @@
 ## Documentación
 
-- [[Castlevania | Recreation]]
+- [[Castlevania|Recreation]]
 - [[General Analysis]]
 - [[Design]]
 - [[UI]]
