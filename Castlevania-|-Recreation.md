@@ -10,7 +10,7 @@ The students involved in this project are:
 
 -David Muñoz [buenozdiaz14]
 
--Ruixan Ji [rrr]
+-Ruixuan Ji [rrr]
 
 -Juncheng Ye [junchengye]
 
