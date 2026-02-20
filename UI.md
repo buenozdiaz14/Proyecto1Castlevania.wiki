@@ -7,8 +7,6 @@
 **game over**
 <img width="809" height="705" alt="Captura de pantalla 2026-02-20 085911" src="https://github.com/user-attachments/assets/24b07ecd-4952-40c7-9cc9-080796100d9d" />
 
-**iconos**<img width="259" height="194" alt="images" src="https://github.com/user-attachments/assets/c0f76b23-6d90-428b-b924-1ac6c0686175" />
-
-enemigos
-![03](https://github.com/user-attachments/assets/3cc57b18-58e5-447c-a1d7-02dc44933a72)
-
+**iconos**
+<img width="259" height="194" alt="images" src="https://github.com/user-attachments/assets/c0f76b23-6d90-428b-b924-1ac6c0686175" />
+![03](https://github.com/user-attachments/assets/c3eadcb8-a559-45b9-8c79-f11a9d210c95)
