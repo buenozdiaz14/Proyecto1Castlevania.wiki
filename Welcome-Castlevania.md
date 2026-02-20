@@ -16,4 +16,8 @@ The students involved in this project are:
 
 ---
 # Index
-
+[General Analysis](https://github.com/buenozdiaz14/Proyecto1Castlevania/wiki/General-Analysis)
+[Design](https://github.com/buenozdiaz14/Proyecto1Castlevania/wiki/Design)
+[UI](https://github.com/buenozdiaz14/Proyecto1Castlevania/wiki/UI)
+[Audio](https://github.com/buenozdiaz14/Proyecto1Castlevania/wiki/Audio)
+[Art](https://github.com/buenozdiaz14/Proyecto1Castlevania/wiki/Art)
