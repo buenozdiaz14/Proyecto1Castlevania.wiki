@@ -1,1 +1,1 @@
-|Music|Image|
+| Music | Image |
