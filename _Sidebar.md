@@ -4,5 +4,5 @@
 - [[General Analysis]]
 - [[Design]]
 - [[UI]]
-- [[Game music]]
+- [[Audio]]
 - [[Art]]
