@@ -1,4 +1,4 @@
-| **Music** | **Description** | **Picture** |
+|   **Music**  |  **Description** |  **Picture**  |
 | :---         |     :---:      |          ---: |
 | git status   | git status     | git status    |
 | git diff     | git diff       | git diff      |
