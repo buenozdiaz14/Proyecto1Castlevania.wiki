@@ -8,11 +8,11 @@
 | [Walking on the Edge](https://github.com/buenozdiaz14/Proyecto1Castlevania/blob/Wiki/Wiki_Content/OGG_Castelvania/08%20Walking%20on%20the%20Edge.ogg)| Center-aligned | Right-aligned |
 | [Heart of Fire](https://github.com/buenozdiaz14/Proyecto1Castlevania/blob/Wiki/Wiki_Content/OGG_Castelvania/09%20Heart%20of%20Fire.ogg)     | git status     | git status    |
 | [Out of Time](https://github.com/buenozdiaz14/Proyecto1Castlevania/blob/Wiki/Wiki_Content/OGG_Castelvania/12%20Out%20of%20Time.ogg)   | git diff       | git diff      |
-| [Stage-Clear](https://github.com/buenozdiaz14/Proyecto1Castlevania/blob/Wiki/Wiki_Content/OGG_Castelvania/05-Stage-Clear.ogg) | Center-aligned | Right-aligned |
-| [Player Miss](https://github.com/buenozdiaz14/Proyecto1Castlevania/blob/Wiki/Wiki_Content/OGG_Castelvania/10%20Player%20Miss.ogg)   | git status     | git status    |
-| [Game Over](https://github.com/buenozdiaz14/Proyecto1Castlevania/blob/Wiki/Wiki_Content/OGG_Castelvania/11%20Game%20Over.ogg)     | git diff       | git diff      |
-| [Poison-Mind](https://github.com/buenozdiaz14/Proyecto1Castlevania/blob/Wiki/Wiki_Content/OGG_Castelvania/04-Poison-Mind.ogg)     | git diff       | git diff      |
-| [Nothing to Lose](https://github.com/buenozdiaz14/Proyecto1Castlevania/blob/Wiki/Wiki_Content/OGG_Castelvania/13%20Nothing%20to%20Lose.ogg)     | git diff       | git diff      |
+| [Poison-Mind](https://github.com/buenozdiaz14/Proyecto1Castlevania/blob/Wiki/Wiki_Content/OGG_Castelvania/04-Poison-Mind.ogg) | Center-aligned | Right-aligned |
+| [Nothing to Lose](https://github.com/buenozdiaz14/Proyecto1Castlevania/blob/Wiki/Wiki_Content/OGG_Castelvania/13%20Nothing%20to%20Lose.ogg)   | git status     | git status    |
 | [Black Night](https://github.com/buenozdiaz14/Proyecto1Castlevania/blob/Wiki/Wiki_Content/OGG_Castelvania/14%20Black%20Night.ogg)     | git diff       | git diff      |
+| [Stage-Clear](https://github.com/buenozdiaz14/Proyecto1Castlevania/blob/Wiki/Wiki_Content/OGG_Castelvania/05-Stage-Clear.ogg)     | git diff       | git diff      |
+| [Player Miss](https://github.com/buenozdiaz14/Proyecto1Castlevania/blob/Wiki/Wiki_Content/OGG_Castelvania/10%20Player%20Miss.ogg)     | git diff       | git diff      |
+| [Game Over](https://github.com/buenozdiaz14/Proyecto1Castlevania/blob/Wiki/Wiki_Content/OGG_Castelvania/11%20Game%20Over.ogg)     | git diff       | git diff      |
 | [All Clear](https://github.com/buenozdiaz14/Proyecto1Castlevania/blob/Wiki/Wiki_Content/OGG_Castelvania/15%20All%20Clear.ogg)     | git diff       | git diff      |
 | [Voyager](https://github.com/buenozdiaz14/Proyecto1Castlevania/blob/Wiki/Wiki_Content/OGG_Castelvania/16%20Voyager.ogg)  | git diff       | git diff      |
