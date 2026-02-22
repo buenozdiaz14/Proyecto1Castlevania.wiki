@@ -4,8 +4,8 @@
 | [Prologue](https://github.com/buenozdiaz14/Proyecto1Castlevania/blob/Wiki/Wiki_Content/OGG_Castelvania/02-Prologue.ogg)     | Story Introduction       | <img width="686" height="386" alt="image" src="https://github.com/user-attachments/assets/18356157-d0c1-4b30-ac6c-fd4a6a427c16" />      |
 | [Vampire-Killer](https://github.com/buenozdiaz14/Proyecto1Castlevania/blob/Wiki/Wiki_Content/OGG_Castelvania/03-Vampire-Killer.ogg) | Stage 1  | <img width="1280" height="720" alt="image" src="https://github.com/user-attachments/assets/fa1863ed-6b43-499e-b563-80b189e5792f" /> |
 | [Stalker](https://github.com/buenozdiaz14/Proyecto1Castlevania/blob/Wiki/Wiki_Content/OGG_Castelvania/06-Stalker.ogg)   | git status     | git status    |
-| Wicked Child](https://github.com/buenozdiaz14/Proyecto1Castlevania/blob/Wiki/Wiki_Content/OGG_Castelvania/07%20Wicked%20Child.ogg)   | git status     | git status    |   | git diff       | git diff      |
-| Walking on the Edge](https://github.com/buenozdiaz14/Proyecto1Castlevania/blob/Wiki/Wiki_Content/OGG_Castelvania/08%20Walking%20on%20the%20Edge.ogg)  | Center-aligned | Right-aligned |
+| Wicked Child](https://github.com/buenozdiaz14/Proyecto1Castlevania/blob/Wiki/Wiki_Content/OGG_Castelvania/07%20Wicked%20Child.ogg)| git status     | git status    |   | git diff       | git diff      |
+| Walking on the Edge](https://github.com/buenozdiaz14/Proyecto1Castlevania/blob/Wiki/Wiki_Content/OGG_Castelvania/08%20Walking%20on%20the%20Edge.ogg)| Center-aligned | Right-aligned |
 | [Heart of Fire](https://github.com/buenozdiaz14/Proyecto1Castlevania/blob/Wiki/Wiki_Content/OGG_Castelvania/09%20Heart%20of%20Fire.ogg)     | git status     | git status    |
 | [Out of Time](https://github.com/buenozdiaz14/Proyecto1Castlevania/blob/Wiki/Wiki_Content/OGG_Castelvania/12%20Out%20of%20Time.ogg)   | git diff       | git diff      |
 | [Stage-Clear](https://github.com/buenozdiaz14/Proyecto1Castlevania/blob/Wiki/Wiki_Content/OGG_Castelvania/05-Stage-Clear.ogg) | Center-aligned | Right-aligned |
