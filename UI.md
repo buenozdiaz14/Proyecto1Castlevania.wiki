@@ -3,11 +3,11 @@
 
 When the player enters the game, the first screen it can see is the Castlevania logo. This screen is actually a video where every element appears with a transition effect while the video goes forward and the Konami logo also appears, which is the company that created the franchise. Clicking on the image below will take you to a video showing the entire introduction.
 
-<img width="945" height="699" alt="Captura de pantalla 2026-02-20 083856" src="https://github.com/user-attachments/assets/0aa6eaac-0628-4d8d-afa1-567fb86be2e9" />
+<img width="945" height="699" alt="Captura de pantalla 2026-02-20 083856" src="https://github.com/user-attachments/assets/0aa6eaac-0628-4d8d-afa1-567fb86be2e9" /> 
 
 Just after the click, appears an introductory video, The screen displays a dark, gothic scene in front of an imposing castle. The atmosphere is mysterious. A stone path, with nighttime background with a dark sky and Medieval architecture, so the first impression it conveys is one of solitude and danger.
 
-<img width="943" height="698" alt="Captura de pantalla 2026-02-23 085129" src="https://github.com/user-attachments/assets/f6c122c4-dfb2-45ca-a6a6-b029c60f6308" />
+<img width="943" height="698" alt="Captura de pantalla 2026-02-23 085129" src="https://github.com/user-attachments/assets/f6c122c4-dfb2-45ca-a6a6-b029c60f6308" />  
 
 the character comes out on the right and moves towards the center of the scene, and is when he opens the door and actually enters the game.
 
