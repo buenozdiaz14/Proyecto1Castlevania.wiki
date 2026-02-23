@@ -4,7 +4,8 @@ When the player enters the game, the first screen it can see is the Castlevania 
 
 <img width="943" height="698" alt="Captura de pantalla 2026-02-23 085129" src="https://github.com/user-attachments/assets/f6c122c4-dfb2-45ca-a6a6-b029c60f6308" />
 
-<img width="945" height="698" alt="Captura de pantalla 2026-02-23 085141" src="https://github.com/user-attachments/assets/06b2756f-9475-4eee-be27-c8a32c49d17f" />
+<img width="947" height="694" alt="Captura de pantalla 2026-02-23 085645" src="https://github.com/user-attachments/assets/d804d5ae-1c21-424e-8ebd-3aa9f3ad92f5" />
+
 
 **HUD**
 <img width="942" height="692" alt="Captura de pantalla 2026-02-20 085249" src="https://github.com/user-attachments/assets/604903e8-ba23-4ae0-9eef-dcd5c3c63c54" />
