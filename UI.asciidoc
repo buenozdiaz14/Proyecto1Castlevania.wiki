@@ -11,7 +11,7 @@ Just after the click, a short animation appears, showing a scene with a huge cas
 
 <img width="947" height="694" alt="Captura de pantalla 2026-02-23 085645" src="https://github.com/user-attachments/assets/d804d5ae-1c21-424e-8ebd-3aa9f3ad92f5" />
 
-### ### ### ### ### In Game Screens
+### In Game Screens
 **HUD**
 <img width="942" height="692" alt="Captura de pantalla 2026-02-20 085249" src="https://github.com/user-attachments/assets/604903e8-ba23-4ae0-9eef-dcd5c3c63c54" />
 
