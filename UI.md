@@ -1,5 +1,5 @@
 **tittle screen**
-When the player enters the game, the first screen it can see is the Castlevania logo and the model of the machine in which is playing. This screen is actually a video where every element appears with a transition effect while the video goes forward. Clicking on the next image will redirect you to a video showing all the introduction from Neo-Geo logo until Main Menu.
+When the player enters the game, the first screen it can see is the Castlevania logo. This screen is actually a video where every element appears with a transition effect while the video goes forward. Clicking on the next image will redirect you to a video showing all the introduction from Neo-Geo logo until Main Menu.
 <img width="945" height="699" alt="Captura de pantalla 2026-02-20 083856" src="https://github.com/user-attachments/assets/0aa6eaac-0628-4d8d-afa1-567fb86be2e9" />
 
 **HUD**
