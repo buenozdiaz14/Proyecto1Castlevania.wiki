@@ -12,11 +12,16 @@ Even though Castlevania is a really popular saga, I've been unable to find any c
 ---
 # Sprites
 <img width="400" height="400" alt="image" src="https://github.com/buenozdiaz14/Proyecto1Castlevania/blob/Wiki/Wiki_Content/Art/Clean%20Sprites/NES-Castlevania-Playable_Characters-Simon%20Belmont_no_background.png" />
+<img width="450" height="400" alt="image" src="https://github.com/buenozdiaz14/Proyecto1Castlevania/blob/Wiki/Wiki_Content/Art/Clean%20Sprites/NES%20-%20Castlevania%20-%20Enemies%20%26%20Bosses%20-%20Bosses-%20Clean.png" />
+<img width="500" height="400" alt="image" src="https://github.com/buenozdiaz14/Proyecto1Castlevania/blob/Wiki/Wiki_Content/Art/Clean%20Sprites/NES%20-%20Castlevania%20-%20Miscellaneous%20-%20Items%20%26%20Objects%20-%20Clean.png" />
 
 # Modified Sprites
 
 ---
 # Level Art
+<img width="900" height="500" alt="image" src="https://github.com/buenozdiaz14/Proyecto1Castlevania/blob/Wiki/Wiki_Content/Art/Clean%20Sprites/NES%20-%20Castlevania%20-%20Miscellaneous%20-%20Tilesets%20-%20Clean.png" />
 
 ---
-#Game Menu screen
+# Game Menu screen
+<img width="400" height="400" alt="image" src="https://github.com/buenozdiaz14/Proyecto1Castlevania/blob/Wiki/Wiki_Content/Art/Clean%20Sprites/NES%20-%20Castlevania%20-%20Miscellaneous%20-%20Title%20Screen%20-Clean.png" />
+
