@@ -2,6 +2,10 @@
 When the player enters the game, the first screen it can see is the Castlevania logo. This screen is actually a video where every element appears with a transition effect while the video goes forward and the Konami logo also appears, which is the company that created the franchise. Clicking on the image below will take you to a video showing the entire introduction.
 <img width="945" height="699" alt="Captura de pantalla 2026-02-20 083856" src="https://github.com/user-attachments/assets/0aa6eaac-0628-4d8d-afa1-567fb86be2e9" />
 
+<img width="943" height="698" alt="Captura de pantalla 2026-02-23 085129" src="https://github.com/user-attachments/assets/f6c122c4-dfb2-45ca-a6a6-b029c60f6308" />
+
+<img width="945" height="698" alt="Captura de pantalla 2026-02-23 085141" src="https://github.com/user-attachments/assets/06b2756f-9475-4eee-be27-c8a32c49d17f" />
+
 **HUD**
 <img width="942" height="692" alt="Captura de pantalla 2026-02-20 085249" src="https://github.com/user-attachments/assets/604903e8-ba23-4ae0-9eef-dcd5c3c63c54" />
 
