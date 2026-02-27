@@ -1,170 +1,322 @@
-# 🦇 Design of the First Castlevania
+# 🦇 Castlevania (1986) – Game Design Analysis
 
-## General Information
+## 1. Narrative Structure
 
-**Title:** Castlevania  
-**Original Title:** Akumajō Dracula (悪魔城ドラキュラ)  
-**Developer:** Konami  
-**Platform:** Nintendo Entertainment System (NES)  
-**Release Year:** 1986  
+### Background Storyline
 
-The first Castlevania established the foundation of the action-platformer genre through precise controls, high difficulty, and a strong gothic horror atmosphere.
+Castlevania (1986), developed by Konami for the Nintendo Entertainment System (NES), follows Simon Belmont, a vampire hunter from the Belmont clan. Every 100 years, Count Dracula resurrects and threatens humanity. Simon enters Dracula’s castle wielding the legendary whip "Vampire Killer" to defeat him.
 
----
+The narrative structure is linear:
 
-# 🎮 Game Design Philosophy
+- Setup: Dracula has returned.
+- Progression: Simon advances deeper into the castle.
+- Climax: Final confrontation with Dracula.
+- Resolution: Dracula is defeated and the castle collapses.
 
-Castlevania is built around deliberate and restrictive mechanics:
-
-- Stiff, committed movement.
-- No mid-air jump correction.
-- Combat based on positioning.
-- Limited sub-weapon usage tied to resource management.
-- Progressive difficulty scaling.
-
-The player's lack of aerial control forces careful timing and planning, making every jump meaningful.
+Storytelling relies on environmental design, enemy theming, and music rather than dialogue.
 
 ---
 
-# 🏰 Story Overview
-
-The game is loosely inspired by the novel *Dracula* by Bram Stoker.
-
-Every 100 years, Count Dracula rises again. The Belmont family has sworn to defeat him. In this installment, Simon Belmont enters Dracula’s castle wielding the legendary whip "Vampire Killer" to destroy the dark lord.
-
-The narrative is minimal and mostly conveyed through atmosphere and the original game manual.
+# 2. Level-by-Level Analysis
 
 ---
 
-# 🗺️ Level Structure
+## Stage 1 – Castle Entrance
 
-The game is divided into six main stages:
+**Difficulty:** Low  
+**Design Purpose:** Introduce movement, combat timing, and sub-weapons.
 
-| Stage   | Environment             | Final Boss              |
-|---------|------------------------|--------------------------|
-| Stage 1 | Castle Entrance        | Giant Bat               |
-| Stage 2 | Interior Halls         | Medusa                  |
-| Stage 3 | Library                | The Mummies             |
-| Stage 4 | Catacombs              | Frankenstein & Igor     |
-| Stage 5 | Clock Tower            | Death                   |
-| Stage 6 | Throne Room            | Dracula                 |
+### Enemies
 
-Each stage introduces new enemy combinations and environmental challenges to increase complexity.
+| Enemy      | Behavior                     | Design Function |
+|------------|------------------------------|-----------------|
+| Zombie     | Slow forward movement        | Teaches whip timing |
+| Bat        | Erratic parabolic flight     | Disrupts jumping |
+| Skeleton   | Throws bones in arc          | Controls space |
 
----
+### Boss
 
-# 👾 Enemy Analysis
+| Boss      | Behavior                     | Difficulty Role |
+|-----------|------------------------------|-----------------|
+| Giant Bat | Large aerial movement pattern | First skill check |
 
-## Basic Enemies
+### Items / Power-Ups
 
-| Enemy        | First Appearance | Behavior                        | Design Function                  |
-|--------------|------------------|----------------------------------|-----------------------------------|
-| Zombie       | Stage 1          | Slowly walks toward player       | Introduces basic combat timing    |
-| Bat          | Stage 1          | Erratic parabolic flight         | Disrupts jumping precision        |
-| Skeleton     | Stage 1          | Throws arcing bones              | Controls horizontal space         |
-| Panther      | Stage 2          | Fast linear leap                 | Punishes slow reaction            |
+| Item        | Function |
+|-------------|----------|
+| Knife       | Straight projectile |
+| Holy Water  | Area damage |
+| Hearts      | Ammo resource |
+| Hidden Meat | Health recovery |
 
----
+### Collision Layout
 
-## Intermediate Enemies
-
-| Enemy            | First Appearance | Trait                        | Player Impact                     |
-|------------------|------------------|------------------------------|------------------------------------|
-| Medusa Head      | Stage 2          | Wave-like movement           | Forces precise jump calculation    |
-| Flea Man         | Stage 3          | Unpredictable bouncing       | Breaks player rhythm               |
-| Armored Knight   | Stage 4          | High durability              | Encourages sub-weapon usage        |
+- Flat terrain
+- Basic stairs
+- Simple platforming
+- Introductory collision logic
 
 ---
 
-## Boss Analysis
+## Stage 2 – Interior Halls
 
-| Boss                    | Stage   | Main Mechanic                          | Combat Design Purpose              |
-|--------------------------|---------|------------------------------------------|-------------------------------------|
-| Giant Bat                | Stage 1 | Wide aggressive flight pattern         | First difficulty spike              |
-| Medusa                   | Stage 2 | Projectile and stun mechanics          | Introduces pattern recognition      |
-| The Mummies              | Stage 3 | Dual enemy coordination                | Divides player attention            |
-| Frankenstein & Igor      | Stage 4 | Dual pressure fight                    | Space control challenge             |
-| Death                    | Stage 5 | Variable scythe projectiles            | High mechanical precision test      |
-| Dracula                  | Stage 6 | Two-phase battle                       | Final mastery check                 |
+**Difficulty:** Medium  
 
----
+### Enemies
 
-# 🧰 Items and Power-Ups
+| Enemy        | Behavior | Design Function |
+|--------------|----------|-----------------|
+| Medusa Head  | Wave-like horizontal flight | Forces jump precision |
+| Panther      | Fast leap attack | Punishes slow reaction |
+| Skeleton     | Bone projectile | Adds ranged pressure |
 
-## Sub-Weapons
+### Boss
 
-| Item          | Heart Cost | Function                          |
-|---------------|------------|-----------------------------------|
-| Knife         | 1          | Fast straight projectile          |
-| Axe           | 1          | High arc projectile               |
-| Holy Water    | 1          | Area damage on impact             |
-| Cross         | 1          | Boomerang-style attack            |
-| Stopwatch     | 5          | Temporarily freezes enemies       |
+| Boss   | Behavior | Difficulty Role |
+|--------|----------|-----------------|
+| Medusa | Projectile attacks | Introduces complex patterns |
 
----
+### Items
 
-## Passive Items
+| Item      | Function |
+|-----------|----------|
+| Axe       | Arcing projectile |
+| Cross     | Boomerang attack |
+| Stopwatch | Freezes enemies |
 
-| Item                     | Function                          |
-|---------------------------|-----------------------------------|
-| Small Heart               | +1 ammo                           |
-| Large Heart               | +5 ammo                           |
-| Money Bag                 | Score increase                    |
-| Hidden Meat               | Restores health                   |
-| Orb                       | Ends the stage                    |
+### Collision Layout
+
+- Narrow platforms
+- Increased verticality
+- More aerial collision risk
 
 ---
 
-# 🧠 Stage-by-Stage Design Analysis
+## Stage 3 – Library
 
-## Stage 1
-- Introduces slow enemies.
-- Teaches whip timing.
-- Accessible first boss.
+**Difficulty:** Medium-High  
 
-## Stage 2
-- Introduces Medusa Heads.
-- Increased vertical navigation.
-- Higher punishment for mistimed jumps.
+### Enemies
 
-## Stage 3
-- Increased verticality.
-- Unpredictable enemies.
-- Constant pressure design.
+| Enemy          | Behavior | Design Function |
+|----------------|----------|-----------------|
+| Flea Man       | Erratic bouncing | Breaks player rhythm |
+| Ghost          | Floating approach | Persistent pressure |
+| Armored Knight | High durability | Encourages sub-weapons |
 
-## Stage 4
-- Durable enemies.
-- Encourages strategic sub-weapon use.
-- Tighter enemy placement.
+### Boss
 
-## Stage 5
-- Moving gears and tight jumps.
-- Heavy Medusa Head usage.
-- Designed frustration curve.
+| Boss        | Behavior | Difficulty Role |
+|-------------|----------|-----------------|
+| The Mummies | Dual coordinated attacks | Divided attention challenge |
 
-## Stage 6
-- Enemy reuse for mastery testing.
-- Resource scarcity.
-- Two-phase final encounter.
+### Collision Layout
+
+- Vertical drops
+- Tight corridors
+- Elevated enemy positions
 
 ---
 
-# 🎨 Artistic and Audio Design
+## Stage 4 – Catacombs
 
-- Gothic architecture.
-- Dark color palette with high contrast.
-- Inspired by classic horror cinema.
-- Iconic soundtrack such as "Vampire Killer".
+**Difficulty:** High  
+
+### Enemies
+
+| Enemy         | Behavior | Design Function |
+|---------------|----------|-----------------|
+| Bone Pillar   | Fire projectiles | Area denial |
+| Knight        | Slow but durable | Damage sponge |
+| Flying Demon  | Aerial dive | Forces spacing |
+
+### Boss
+
+| Boss                  | Behavior | Difficulty Role |
+|-----------------------|----------|-----------------|
+| Frankenstein & Igor   | Dual pressure fight | Multi-threat management |
+
+### Collision Layout
+
+- Confined spaces
+- Layered platforms
+- High enemy density
 
 ---
 
-# ⚖️ Conclusion
+## Stage 5 – Clock Tower
 
-The original Castlevania stands out because of:
+**Difficulty:** Very High  
 
-- High but fair difficulty.
-- Strategic enemy placement.
-- Simple mechanics with deep tactical implications.
-- Strong cohesion between gameplay and atmosphere.
+### Enemies
 
-It laid the foundation for one of the most influential action-platformer franchises in gaming history.
+| Enemy        | Behavior | Design Function |
+|--------------|----------|-----------------|
+| Medusa Head  | Constant wave motion | Jump disruption |
+| Axe Knight   | High arc projectile | Forces positioning |
+
+### Boss
+
+| Boss  | Behavior | Difficulty Role |
+|-------|----------|-----------------|
+| Death | Multiple scythe projectiles | Precision mastery test |
+
+### Collision Layout
+
+- Moving gears (dynamic platforms)
+- Narrow landing zones
+- Heavy fall punishment
+
+---
+
+## Stage 6 – Throne Room
+
+**Difficulty:** Extreme  
+
+### Enemies
+
+| Enemy | Behavior | Design Function |
+|-------|----------|-----------------|
+| Mixed enemy reuse | Combined patterns | Final mastery test |
+
+### Boss
+
+| Boss     | Behavior | Difficulty Role |
+|----------|----------|-----------------|
+| Dracula  | Two-phase teleporting fight | Final mechanical test |
+
+### Collision Layout
+
+- Minimal space
+- Boss teleport triggers
+- High-risk knockback zones
+
+---
+
+# 3. Gameplay
+
+## Core Mechanics
+
+- 2D side-scrolling platformer.
+- Fixed jump arc (no air correction).
+- Primary whip weapon.
+- Sub-weapons consume hearts (ammo).
+- Knockback when damaged.
+- Lives and limited continues.
+- Time limit per stage.
+
+---
+
+## Game Rules
+
+| Rule | Effect |
+|------|--------|
+| Player health reaches zero | Lose one life |
+| Player falls into pit | Instant death |
+| Timer reaches zero | Instant death |
+| Boss defeated | Orb spawns |
+| Orb collected | Stage completed |
+
+---
+
+## Object Categories
+
+### Player Character Object
+
+| Property | Description |
+|----------|------------|
+| Position (X,Y) | Tile-based coordinates |
+| Health | Damage capacity |
+| Lives | Remaining attempts |
+| Heart Count | Ammo resource |
+| Equipped Sub-Weapon | Current special attack |
+| Jump State | Grounded/Airborne |
+| Attack State | Idle/Whip/Sub-weapon |
+
+---
+
+### Non-Player Characters (Enemies)
+
+| Property | Description |
+|----------|------------|
+| Position | Spawn location |
+| Movement Pattern | AI behavior |
+| Damage Value | Player damage |
+| Health Value | Enemy durability |
+| Collision Box | Hit detection area |
+
+---
+
+### Room Objects
+
+| Object Type | Function |
+|------------|----------|
+| Solid Tiles | Block movement |
+| Platforms | Standable surfaces |
+| Stairs | Special vertical movement |
+| Moving Gears | Dynamic platforms |
+
+---
+
+### Scoring / Health Objects
+
+| Object | Effect |
+|--------|--------|
+| Small Heart | +1 ammo |
+| Large Heart | +5 ammo |
+| Hidden Meat | Restore health |
+| Money Bag | Increase score |
+| Orb | End stage |
+
+---
+
+## Events and Triggered Actions
+
+| Event | Triggered Action |
+|-------|-----------------|
+| Attack button pressed | Spawn whip hitbox |
+| Sub-weapon button pressed | Consume heart, spawn projectile |
+| Player hit by enemy | Reduce health, apply knockback |
+| Player collects heart | Increase ammo |
+| Boss HP = 0 | Spawn orb |
+| Timer = 0 | Player death |
+
+---
+
+# 4. Controls
+
+## NES Controller Mapping
+
+| Button | Action |
+|--------|--------|
+| D-Pad Left/Right | Move |
+| D-Pad Up | Climb stairs |
+| D-Pad Down | Descend stairs |
+| A Button | Jump |
+| B Button | Attack |
+| Start | Pause |
+
+---
+
+## Control Design Analysis
+
+- Jump trajectory is fixed.
+- Attacks briefly lock movement.
+- Stairs override normal movement logic.
+- Knockback can cause positional punishment.
+
+The control rigidity reinforces precision-based difficulty and intentional design tension.
+
+---
+
+# Conclusion
+
+Castlevania (1986) demonstrates:
+
+- Structured linear progression
+- Precision-based mechanical design
+- Strategic enemy placement
+- Gradual difficulty escalation
+- Minimal narrative but strong thematic cohesion
+
+It remains a foundational example of early action-platformer design.
