@@ -22,7 +22,7 @@ Even though Castlevania is a really popular saga, I've been unable to find any c
 
 ---
 # Game Menu screen
-<img width="400" height="400" alt="image" src="https://github.com/buenozdiaz14/Proyecto1Castlevania/blob/Wiki/Wiki_Content/Art/Clean%20Sprites/NES%20-%20Castlevania%20-%20Miscellaneous%20-%20Title%20Screen%20-Clean.png" />
+<img width="500" height="400" alt="image" src="https://github.com/buenozdiaz14/Proyecto1Castlevania/blob/Wiki/Wiki_Content/Art/Clean%20Sprites/NES%20-%20Castlevania%20-%20Miscellaneous%20-%20Title%20Screen%20-Clean.png" />
 
 ---
 # Cutscene and Credits
