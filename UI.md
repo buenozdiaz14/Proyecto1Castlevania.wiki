@@ -19,7 +19,7 @@ the character comes out on the right and moves towards the center of the scene, 
 
 **HUD**
 In the HUD there are different things that we can talk about.
-
+SCORE: Displays the player's score. It increases by defeating enemies, collecting hearts, or completing stages. This reinforces the arcade component of the game, which is all about chasing high scores.
 
 <img width="943" height="666" alt="Captura de pantalla 2026-03-02 093148" src="https://github.com/user-attachments/assets/187fbc18-317e-406c-95ee-3ec5c9d0c2db" />
 
