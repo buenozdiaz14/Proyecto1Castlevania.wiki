@@ -22,7 +22,8 @@ In the HUD there are different things that we can talk about.
 
 
 <img width="943" height="666" alt="Captura de pantalla 2026-03-02 093148" src="https://github.com/user-attachments/assets/187fbc18-317e-406c-95ee-3ec5c9d0c2db" />
-<img width="666" height="490" alt="Captura de pantalla 2026-03-02 093229" src="https://github.com/user-attachments/assets/50939471-c175-496b-bd74-67673677ef4a" />
+
+
 
 
 **game over**
