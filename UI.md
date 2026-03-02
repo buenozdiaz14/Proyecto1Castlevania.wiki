@@ -28,12 +28,15 @@ SCORE, Displays the player's score. It increases by defeating enemies, collectin
 
 PLAYER, an red bar appears representing your character's health; it decreases when you take damage and is designed for quick reading.
 
-ENEMY, an orange bar appears when an enemy is on screen.
+ENEMY, an orange bar appears when an enemy is on screen, It enhances the drama of the fight.
 
 TIMER, Countdown timer. If it reaches 0, the player loses a life, so this adds constant pressure and prevents the player from progressing too slowly.
 
 STAGE, Indicates the current level, this is very useful for tracking progress in a linear, block-divided game.
 
+Sub-weapon (red box in the image), the red box shows the equipped secondary weapon.
+
+Heart counter, number next to the heart icon, does not represent life, but ammunition for sub-weapons.
 
 **game over**
 <img width="809" height="705" alt="Captura de pantalla 2026-02-20 085911" src="https://github.com/user-attachments/assets/24b07ecd-4952-40c7-9cc9-080796100d9d" />
