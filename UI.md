@@ -19,12 +19,14 @@ the character comes out on the right and moves towards the center of the scene, 
 
 **HUD**
 In the HUD there are different things that we can talk about.
-SCORE: Displays the player's score. It increases by defeating enemies, collecting hearts, or completing stages. This reinforces the arcade component of the game, which is all about chasing high scores.
 
 <img width="943" height="666" alt="Captura de pantalla 2026-03-02 093148" src="https://github.com/user-attachments/assets/187fbc18-317e-406c-95ee-3ec5c9d0c2db" />
 
+SCORE: Displays the player's score. It increases by defeating enemies, collecting hearts, or completing stages. This reinforces the arcade component of the game, which is all about chasing high scores.
 
+TIMER, Countdown timer. If it reaches 0, the player loses a life, so this adds constant pressure and prevents the player from progressing too slowly.
 
+STAGE, Indicates the current level, this is very useful for tracking progress in a linear, block-divided game.
 
 **game over**
 <img width="809" height="705" alt="Captura de pantalla 2026-02-20 085911" src="https://github.com/user-attachments/assets/24b07ecd-4952-40c7-9cc9-080796100d9d" />
