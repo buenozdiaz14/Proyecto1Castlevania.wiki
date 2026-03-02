@@ -8,7 +8,7 @@ Just after the click, appears an introductory video, The screen displays a dark,
 
 <img width="943" height="698" alt="Captura de pantalla 2026-02-23 085129" src="https://github.com/user-attachments/assets/f6c122c4-dfb2-45ca-a6a6-b029c60f6308" />  
 
-the character comes out on the right and moves towards the center of the scene, and is when he opens the door and actually enters the game.
+The character comes out on the right and moves towards the center of the scene, and is when he opens the door and actually enters the game.
 
 <img width="947" height="694" alt="Captura de pantalla 2026-02-23 085645" src="https://github.com/user-attachments/assets/d804d5ae-1c21-424e-8ebd-3aa9f3ad92f5" />
 
