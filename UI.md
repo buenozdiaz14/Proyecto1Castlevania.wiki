@@ -44,7 +44,7 @@ Sub-weapon (red box in the image), the red box shows the equipped secondary weap
 
 **game over**
 
-<img width="1033" height="817" alt="Captura de pantalla 2026-03-02 104431" src="https://github.com/user-attachments/assets/2b80c2f6-19af-4991-8df4-79ce49bd3287" />
+<img width="1033" height="817" alt="Captura de pantalla 2026-03-02 104431" src="https://github.com/user-attachments/assets/80fb0642-4ca4-4458-a903-91f23dd285b5" />
 
 
 <img width="809" height="705" alt="Captura de pantalla 2026-02-20 085911" src="https://github.com/user-attachments/assets/24b07ecd-4952-40c7-9cc9-080796100d9d" />
