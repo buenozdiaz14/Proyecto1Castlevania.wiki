@@ -45,6 +45,7 @@ Sub-weapon (red box in the image), the red box shows the equipped secondary weap
 # Game Over
 
 This is the last screen shown within the game.
+
 <img width="1034" height="749" alt="Captura de pantalla 2026-03-02 104914" src="https://github.com/user-attachments/assets/5b486f3f-3e9c-4769-8016-07da9caef6c1" />
 
 Then appears a black screen with a Game Over in the middle, then the player can select between continue or end.
