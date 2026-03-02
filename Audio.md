@@ -1,6 +1,6 @@
 | **Music** |  **Description** | **Picture** |
 | :---: |     :---:      | :---: |
-| [Underground](https://github.com/buenozdiaz14/Proyecto1Castlevania/blob/Wiki/Wiki_Content/OGG_Castelvania/01-Underground.ogg)   | Menu Music     | <img width="1260" height="240" alt="image" src="https://github.com/user-attachments/assets/fa330a9b-bb26-4414-b860-63d6dc8dc4d5" />   |
+| [Underground](https://github.com/buenozdiaz14/Proyecto1Castlevania/blob/Wiki/Wiki_Content/OGG_Castelvania/01-Underground.ogg)   | Menu Music     | <img width="1260" height="360" alt="image" src="https://github.com/user-attachments/assets/fa330a9b-bb26-4414-b860-63d6dc8dc4d5" />   |
 | [Prologue](https://github.com/buenozdiaz14/Proyecto1Castlevania/blob/Wiki/Wiki_Content/OGG_Castelvania/02-Prologue.ogg)     | Story Introduction       | <img width="1260" height="560" alt="image" src="https://github.com/user-attachments/assets/18356157-d0c1-4b30-ac6c-fd4a6a427c16" />      |
 | [Vampire-Killer](https://github.com/buenozdiaz14/Proyecto1Castlevania/blob/Wiki/Wiki_Content/OGG_Castelvania/03-Vampire-Killer.ogg) | Level 1  | <img width="720" height="560" alt="image" src="https://github.com/user-attachments/assets/fa1863ed-6b43-499e-b563-80b189e5792f" /> |
 | [Stalker](https://github.com/buenozdiaz14/Proyecto1Castlevania/blob/Wiki/Wiki_Content/OGG_Castelvania/06-Stalker.ogg)   | Level 2    | <img width="720" height="560" alt="image" src="https://github.com/user-attachments/assets/0db4f4f7-601b-4a70-87f0-80c43fc0e68a" />    |
