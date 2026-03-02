@@ -43,7 +43,8 @@ STAGE, Indicates the current level, this is very useful for tracking progress in
 Sub-weapon (red box in the image), the red box shows the equipped secondary weapon.
 
 **game over**
-<img width="943" height="666" alt="556782785-187fbc18-317e-406c-95ee-3ec5c9d0c2db" src="https://github.com/user-attachments/assets/40983143-77ca-4cbf-9db3-ae3cc66c8d28" />
+
+<img width="1033" height="817" alt="Captura de pantalla 2026-03-02 104431" src="https://github.com/user-attachments/assets/2b80c2f6-19af-4991-8df4-79ce49bd3287" />
 
 
 <img width="809" height="705" alt="Captura de pantalla 2026-02-20 085911" src="https://github.com/user-attachments/assets/24b07ecd-4952-40c7-9cc9-080796100d9d" />
