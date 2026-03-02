@@ -30,13 +30,21 @@ PLAYER, an red bar appears representing your character's health; it decreases wh
 
 ENEMY, an orange bar appears when an enemy is on screen, It enhances the drama of the fight.
 
+### Orange Colour:
+
 TIMER, Countdown timer. If it reaches 0, the player loses a life, so this adds constant pressure and prevents the player from progressing too slowly.
+
+### Pink Colour:
+
+Heart counter, number next to the heart icon, does not represent life, but ammunition for sub-weapons.
+
+### Blue Colour:
 
 STAGE, Indicates the current level, this is very useful for tracking progress in a linear, block-divided game.
 
-Sub-weapon (red box in the image), the red box shows the equipped secondary weapon.
+### Red Colour:
 
-Heart counter, number next to the heart icon, does not represent life, but ammunition for sub-weapons.
+Sub-weapon (red box in the image), the red box shows the equipped secondary weapon.
 
 **game over**
 <img width="809" height="705" alt="Captura de pantalla 2026-02-20 085911" src="https://github.com/user-attachments/assets/24b07ecd-4952-40c7-9cc9-080796100d9d" />
