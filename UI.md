@@ -25,6 +25,7 @@ In the HUD there are different things that we can talk about.
 ### Green Colour:
 
 SCORE, Displays the player's score. It increases by defeating enemies, collecting hearts, or completing stages. This reinforces the arcade component of the game, which is all about chasing high scores.
+
 PLAYER, an red bar appears representing your character's health; it decreases when you take damage and is designed for quick reading.
 
 ENEMY, an orange bar appears when an enemy is on screen.
