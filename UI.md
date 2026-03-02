@@ -28,6 +28,9 @@ TIMER, Countdown timer. If it reaches 0, the player loses a life, so this adds c
 
 STAGE, Indicates the current level, this is very useful for tracking progress in a linear, block-divided game.
 
+PLAYER, an red bar appears representing your character's health; it decreases when you take damage and is designed for quick reading.
+
+ENEMY: and orange bar appears when an enemy is on screen
 **game over**
 <img width="809" height="705" alt="Captura de pantalla 2026-02-20 085911" src="https://github.com/user-attachments/assets/24b07ecd-4952-40c7-9cc9-080796100d9d" />
 
