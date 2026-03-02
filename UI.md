@@ -20,7 +20,8 @@ the character comes out on the right and moves towards the center of the scene, 
 **HUD**
 In the HUD there are different things that we can talk about.
 
-<img width="1469" height="1079" alt="Captura de pantalla 2026-03-02 092859" src="https://github.com/user-attachments/assets/3208ba3e-4462-4abf-a996-9a183bb2f379" />
+
+<img width="943" height="666" alt="Captura de pantalla 2026-03-02 093148" src="https://github.com/user-attachments/assets/187fbc18-317e-406c-95ee-3ec5c9d0c2db" />
 
 
 **game over**
