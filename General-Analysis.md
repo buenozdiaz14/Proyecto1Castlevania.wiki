@@ -14,3 +14,4 @@ Castlevania (1986) is considered a side-scroller action and adventure plataforme
 
 ---
 # History of the Game
+The original game of Castlevania was released in 9/26/1986 around Japan, and much later it was released around the rest of the world (1987 on North America, 1988 on Europe). It was created by the development team of Konami, wi
