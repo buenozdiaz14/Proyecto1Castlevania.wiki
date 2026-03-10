@@ -335,7 +335,6 @@ Storytelling relies on environmental design, enemy theming, and music rather tha
 <p align="center">
 <img src="https://github.com/buenozdiaz14/Proyecto1Castlevania/blob/Wiki/Wiki_Content/StageCastlevania/controls.jpeg?raw=true" width="600">
 </p>
----
 
 ## Control Design Analysis
 
