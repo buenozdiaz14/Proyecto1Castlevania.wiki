@@ -56,6 +56,12 @@ Storytelling relies on environmental design, enemy theming, and music rather tha
 - Simple platforming
 - Introductory collision logic
 
+### Stage Image
+
+<p align="center">
+<img src="https://github.com/buenozdiaz14/Proyecto1Castlevania/blob/Wiki/Wiki_Content/StageCastlevania/stage1.png?raw=true" width="600">
+</p>
+
 ---
 
 ## Stage 2 – Interior Halls
@@ -90,6 +96,12 @@ Storytelling relies on environmental design, enemy theming, and music rather tha
 - Increased verticality
 - More aerial collision risk
 
+### Stage Image
+
+<p align="center">
+<img src="PASTE_IMAGE_LINK_HERE" width="600">
+</p>
+
 ---
 
 ## Stage 3 – Library
@@ -115,6 +127,12 @@ Storytelling relies on environmental design, enemy theming, and music rather tha
 - Vertical drops
 - Tight corridors
 - Elevated enemy positions
+
+### Stage Image
+
+<p align="center">
+<img src="PASTE_IMAGE_LINK_HERE" width="600">
+</p>
 
 ---
 
@@ -142,6 +160,12 @@ Storytelling relies on environmental design, enemy theming, and music rather tha
 - Layered platforms
 - High enemy density
 
+### Stage Image
+
+<p align="center">
+<img src="PASTE_IMAGE_LINK_HERE" width="600">
+</p>
+
 ---
 
 ## Stage 5 – Clock Tower
@@ -167,6 +191,12 @@ Storytelling relies on environmental design, enemy theming, and music rather tha
 - Narrow landing zones
 - Heavy fall punishment
 
+### Stage Image
+
+<p align="center">
+<img src="PASTE_IMAGE_LINK_HERE" width="600">
+</p>
+
 ---
 
 ## Stage 6 – Throne Room
@@ -190,6 +220,12 @@ Storytelling relies on environmental design, enemy theming, and music rather tha
 - Minimal space
 - Boss teleport triggers
 - High-risk knockback zones
+
+### Stage Image
+
+<p align="center">
+<img src="PASTE_IMAGE_LINK_HERE" width="600">
+</p>
 
 ---
 
