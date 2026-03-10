@@ -99,7 +99,7 @@ Storytelling relies on environmental design, enemy theming, and music rather tha
 ### Stage Image
 
 <p align="center">
-<img src="PASTE_IMAGE_LINK_HERE" width="600">
+<img src="https://github.com/buenozdiaz14/Proyecto1Castlevania/blob/Wiki/Wiki_Content/StageCastlevania/stage2.png?raw=true" width="600">
 </p>
 
 ---
@@ -131,7 +131,7 @@ Storytelling relies on environmental design, enemy theming, and music rather tha
 ### Stage Image
 
 <p align="center">
-<img src="PASTE_IMAGE_LINK_HERE" width="600">
+<img src="https://github.com/buenozdiaz14/Proyecto1Castlevania/blob/Wiki/Wiki_Content/StageCastlevania/stage3.png?raw=true" width="600">
 </p>
 
 ---
@@ -163,7 +163,7 @@ Storytelling relies on environmental design, enemy theming, and music rather tha
 ### Stage Image
 
 <p align="center">
-<img src="PASTE_IMAGE_LINK_HERE" width="600">
+<img src="https://github.com/buenozdiaz14/Proyecto1Castlevania/blob/Wiki/Wiki_Content/StageCastlevania/stage4.png?raw=true" width="600">
 </p>
 
 ---
@@ -194,7 +194,7 @@ Storytelling relies on environmental design, enemy theming, and music rather tha
 ### Stage Image
 
 <p align="center">
-<img src="PASTE_IMAGE_LINK_HERE" width="600">
+<img src="https://github.com/buenozdiaz14/Proyecto1Castlevania/blob/Wiki/Wiki_Content/StageCastlevania/stage5.png?raw=true" width="600">
 </p>
 
 ---
@@ -224,7 +224,7 @@ Storytelling relies on environmental design, enemy theming, and music rather tha
 ### Stage Image
 
 <p align="center">
-<img src="PASTE_IMAGE_LINK_HERE" width="600">
+<img src="https://github.com/buenozdiaz14/Proyecto1Castlevania/blob/Wiki/Wiki_Content/StageCastlevania/stage6.png?raw=true" width="600">
 </p>
 
 ---
